@@ -1,6 +1,4 @@
-Outline of core product features:
-
-_Work in progress - Reviewing postmill object models as starting point_
+_Work in progress - Reviewing Postmill object models as starting point_
 
   * Themes
   * Wiki
