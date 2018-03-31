@@ -14,37 +14,62 @@ _Work in progress - Reviewing Postmill object models as starting point_
         * Submission Lock
     * Subscription
   * Submission
-    * Initiate
-    * Save
-    * Edit
-    * Flair
-    * Upvote
-    * Downvote
-    * Delete
-    * Reply
-    * Report
+    * Initiate - 
+    * Save - 
+    * Edit - 
+    * Flair - 
+    * Upvote - 
+    * Downvote - 
+    * Delete - 
+    * Reply - 
+    * Report - 
   * Comment
-    * Initiate
-    * Save
-    * Edit
-    * Flair
-    * Upvote
-    * Downvote
-    * Delete
-    * Reply
-    * Report
+    * Initiate - 
+    * Save - 
+    * Edit - 
+    * Flair - 
+    * Upvote - 
+    * Downvote - 
+    * Delete - 
+    * Reply - 
+    * Report - 
+  * Message - 
+    * Initiate - 
+    * Save - 
+    * Reply - 
+    * Report - 
   * Notification/Inbox
-    * New item notification
-    * View messages
-    * View mentions
-    * View submission replies
-    * View comment replies
-    * Clear notification
+    * New item(s) notification - 
+    * View messages - 
+    * View mentions - 
+    * View submission replies - 
+    * View comment replies - 
+    * Clear notification - 
   * Admin
+    * Ban user - 
+    * Unban user - 
+    * IP ban user - 
+    * IP unban user - 
+    * Approve comment - 
+    * Remove comment - 
+    * Approve post - 
+    * Remove post - 
+    * Add moderator - 
+    * Remove moderator - 
   * Moderator
+    * Ban user - 
+    * Unban user - 
+    * Queue
+      * View blacklisted - 
+      * View reported - 
+      * View spam - 
+    * Approve comment - 
+    * Remove comment - 
+    * Approve post - 
+    * Remove post - 
   * User
-    * Log in
-    * Log out
-    * Ban
-    * Block
-    * Flags
+    * Flag - 
+    * Log in - 
+    * Log out - 
+    * Message - 
+    * Block - 
