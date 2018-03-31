@@ -14,22 +14,52 @@ _Work in progress - Reviewing Postmill object models as starting point_
         * Submission Lock
     * Subscription
   * Submission
+    * _entities:_
+      * ID - 
+      * Title - 
+      * URL - 
+      * Body -
+      * Forum - 
+      * Author - 
+      * Stickied - 
+      * Distinguished - 
+      * Timestamp - 
     * Initiate - 
     * Save - 
+    * Image - 
     * Edit - 
     * Flair - 
     * Upvote - 
     * Downvote - 
+    * Lock - 
+    * Unlock - 
+    * Sticky - 
+    * Unsticky - 
+    * Distinguish - 
+    * Undistinguish - 
     * Delete - 
     * Reply - 
     * Report - 
   * Comment
+    * _entities:_
+      * ID - 
+      * Title - 
+      * Body -
+      * Forum - 
+      * Author - 
+      * Stickied - 
+      * Distinguished - 
+      * Timestamp - 
     * Initiate - 
     * Save - 
     * Edit - 
     * Flair - 
     * Upvote - 
     * Downvote - 
+    * Sticky - 
+    * Unsticky - 
+    * Distinguish - 
+    * Undistinguish - 
     * Delete - 
     * Reply - 
     * Report - 
