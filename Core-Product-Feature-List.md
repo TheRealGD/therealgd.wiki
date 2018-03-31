@@ -2,7 +2,6 @@ _Work in progress - Reviewing Postmill object models as starting point_
 
   * Themes
   * Wiki
-  * IP Ban
   * Forum
     * Ban
     * Category
@@ -12,7 +11,9 @@ _Work in progress - Reviewing Postmill object models as starting point_
         * Comment Deletion
         * Submission Deletion
         * Submission Lock
-    * Subscription
+    * Subscribe - 
+    * Unsubscribe - 
+    * Submissions - 
   * Submission
     * _entities:_
       * ID - 
