@@ -56,6 +56,8 @@ _Work in progress - Reviewing Postmill object models as starting point_
     * Remove post - 
     * Add moderator - 
     * Remove moderator - 
+    * Create forum - 
+    * Remove forum - 
   * Moderator
     * Ban user - 
     * Unban user - 
