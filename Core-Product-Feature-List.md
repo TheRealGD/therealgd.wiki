@@ -15,10 +15,10 @@ _Work in progressReviewing Postmill object models as starting point_
     * Unsubscribe
     * Submissions
   * Submission
-    * InitiateBegin submission creation
-    * SaveCommit submission
-    * ImageScraped thumbnail image (og:image)
-    * EditModify submission title/body
+    * Initiate - Start submission creation
+    * Save - Commit submission
+    * Image - Scraped thumbnail image (og:image)
+    * Edit - Modify submission title/body
     * Add Flair
     * Modify Flair
     * Remove Flair
