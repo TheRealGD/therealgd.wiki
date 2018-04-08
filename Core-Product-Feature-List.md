@@ -6,17 +6,21 @@ _Work in progress... Reviewing Postmill object models as starting point_
 
 ----
 
-  * Themes
-    * Create
-    * Save
-    * Edit
-    * Delete
-  * Wiki
-    * Page
+  
+  * Global
+    * Bans
+    * Themes
       * Create
       * Save
       * Edit
       * Delete
+    * Wiki
+      * Page
+        * Create
+        * Save
+        * Edit
+        * Delete
+        * Revision history
   * Forum
     * Title
       * Edit
@@ -41,6 +45,14 @@ _Work in progress... Reviewing Postmill object models as starting point_
     * Featured?
     * Theme
     * Bans
+    * Wiki†
+      * Page†
+        * Create†
+        * Save†
+        * Edit†
+        * Delete†
+        * Revision history†
+    * Webhook
   * Submission
     * Initiate
     * Save
