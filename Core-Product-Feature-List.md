@@ -1,24 +1,32 @@
-_Work in progressReviewing Postmill object models as starting point_
+_Work in progress... Reviewing Postmill object models as starting point_
 
   * Themes
   * Wiki
   * Forum
-    * Ban
-    * Category
+    * Title
+    * Description
+    * Sidebar
+    * Moderators
+      * Add
+      * Remove
     * Log
       * Entry
         * Ban
         * Comment Deletion
         * Submission Deletion
         * Submission Lock
-    * Subscribe
-    * Unsubscribe
+    * Subscription
+      * Subscribe
+      * Unsubscribe
     * Submissions
+    * Featured?
+    * Theme
+    * Bans
   * Submission
-    * Initiate - Start submission creation
-    * Save - Commit submission
-    * Image - Scraped thumbnail image (og:image)
-    * Edit - Modify submission title/body
+    * Initiate
+    * Save
+    * Edit
+    * Image (og:image)
     * Add Flair
     * Modify Flair
     * Remove Flair
@@ -56,18 +64,12 @@ _Work in progressReviewing Postmill object models as starting point_
     * Save
     * Reply
     * Report
-  * Notification/Inbox
-    * New item(s) notification
-    * View messages
-    * View mentions
-    * View submission replies
-    * View comment replies
-    * Clear notification
+
   * Admin
     * Ban user
-    * Unban user
+    * Rescind user ban
     * IP ban user
-    * IP unban user
+    * Rescind IP ban user
     * Approve comment
     * Remove comment
     * Approve post
@@ -78,11 +80,11 @@ _Work in progressReviewing Postmill object models as starting point_
     * Remove forum
   * Moderator
     * Ban user
-    * Unban user
-    * Queue
-      * View blacklisted
-      * View reported
-      * View spam
+    * Rescind user ban
+    * Queue^2
+      * View blacklisted^1
+      * View reported^2
+      * View spam^1
     * Approve comment
     * Remove comment
     * Approve post
@@ -93,3 +95,16 @@ _Work in progressReviewing Postmill object models as starting point_
     * Log out
     * Message
     * Block
+      * Block
+      * Unblock
+    * Notifications
+      * Show notifications
+      * Clear notifications
+    * Inbox
+      * View messages
+      * View mentions
+      * View submission replies
+      * View comment replies
+
+^1 - Not implemented
+^2 - In-process
