@@ -1,5 +1,9 @@
 _Work in progress... Reviewing Postmill object models as starting point_
 
+† - Not implemented
+
+‡ - In-process
+
   * Themes
   * Wiki
   * Forum
@@ -64,7 +68,6 @@ _Work in progress... Reviewing Postmill object models as starting point_
     * Save
     * Reply
     * Report
-
   * Admin
     * Ban user
     * Rescind user ban
@@ -114,6 +117,3 @@ _Work in progress... Reviewing Postmill object models as starting point_
       * View mentions
       * View submission replies
       * View comment replies
-
-† - Not implemented
-‡ - In-process
