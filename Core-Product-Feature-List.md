@@ -44,7 +44,10 @@ _Work in progress... Reviewing Postmill object models as starting point_
       * Unsubscribe
     * Submissions
     * Featured?
-    * Theme
+    * Theme/stylesheet
+      * Default
+      * Available themes
+      * Create theme
     * Bans
     * Wiki†
       * Page†
@@ -68,12 +71,12 @@ _Work in progress... Reviewing Postmill object models as starting point_
       * Edit†
       * Remove†
     * Voting
-      * Upvote
+      * Upvotea
       * Downvote
     * Lock
       * Lock
       * Unlock
-    * Sticky
+    * Sticky (implemented as forum mod post)
       * Sticky
       * Unsticky
     * Distinguish†
@@ -161,6 +164,25 @@ _Work in progress... Reviewing Postmill object models as starting point_
       * Log out
       * Change password
       * Recover password
+    * Settings
+      * Default front page
+        * Featured
+        * Subscribed
+        * All
+        * Moderated
+      * Link preferences
+        * Open in new tab
+        * Browse forward
+      * Fetch submission titles
+      * Preferred theme
+        * Default
+        * User selection
+      * Night mode
+        * Enabled
+        * Disabled
+      * Custom sytlesheets
+        * Enabled
+        * Disabled
     * Profile
       * Biography
       * Overview permalinks
@@ -170,6 +192,7 @@ _Work in progress... Reviewing Postmill object models as starting point_
     * Block
       * Block
       * Unblock
+    * Block list
     * Notifications
       * Show notifications
       * Clear notifications
