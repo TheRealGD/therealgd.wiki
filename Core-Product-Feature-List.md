@@ -29,42 +29,51 @@ _Work in progress... Reviewing Postmill object models as starting point_
     * Initiate
     * Save
     * Edit
-    * Image (open graph image scrape)
-    * Flair†
-      * Add
-      * Edit
-      * Remove
-    * Upvote
-    * Downvote
-    * Lock
-    * Unlock
-    * Sticky
-    * Unsticky
-    * Admin Distinguish†
-    * Admin Undistinguish†
-    * Moderator Distinguish†
-    * Moderator Undistinguish†
     * Delete
     * Reply
     * Report
+    * Image (open graph image scrape)
+    * Flair†
+      * Add†
+      * Edit†
+      * Remove†
+    * Voting
+      * Upvote
+      * Downvote
+    * Lock
+      * Lock
+      * Unlock
+    * Sticky
+      * Sticky
+      * Unsticky
+    * Distinguish†
+      * Admin Distinguish†
+      * Admin Undistinguish†
+      * Moderator Distinguish†
+      * Moderator Undistinguish†
+
   * Comment
     * Initiate
     * Save
     * Edit
-    * Add Flair
-    * Modify Flair
-    * Remove Flair
-    * Upvote
-    * Downvote
-    * Sticky
-    * Unsticky
-    * Admin Distinguish†
-    * Admin Undistinguish†
-    * Moderator Distinguish†
-    * Moderator Undistinguish†
     * Delete
     * Reply
     * Report
+    * Flair
+      * Add Flair†
+      * Modify Flair†
+      * Remove Flair†
+    * Voting
+      * Upvote
+      * Downvote
+    * Sticky
+      * Sticky
+      * Unsticky
+    * Distinguish
+      * Admin Distinguish†
+      * Admin Undistinguish†
+      * Moderator Distinguish†
+      * Moderator Undistinguish†
   * Message
     * Initiate
     * Save
@@ -104,9 +113,12 @@ _Work in progress... Reviewing Postmill object models as starting point_
     * Delete comment
     * Delete post
   * User
+    * Session
+      * Log in
+      * Log out
+      * Change password
+      * Recover password
     * Flag
-    * Log in
-    * Log out
     * Message
     * Block
       * Block
