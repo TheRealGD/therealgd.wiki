@@ -33,7 +33,8 @@ _Work in progress... Reviewing Postmill object models as starting point_
       * Save
     * Log
       * Entry
-        * Ban
+        * User ban
+        * Rescind user ban
         * Comment deletion
         * Submission deletion
         * Submission lock
@@ -60,6 +61,7 @@ _Work in progress... Reviewing Postmill object models as starting point_
     * Delete
     * Reply
     * Report
+    * Permalink
     * Image (open graph image scrape)
     * Flair†
       * Add†
@@ -86,6 +88,7 @@ _Work in progress... Reviewing Postmill object models as starting point_
     * Delete
     * Reply
     * Report
+    * Permalink
     * Flair†
       * Add flair†
       * Modify flair†
@@ -106,18 +109,18 @@ _Work in progress... Reviewing Postmill object models as starting point_
     * Save
     * Reply
     * Report
-  * Admin
+  * Admin (inherits moderator/user)
     * Bans
       * Ban user
       * Rescind user ban
       * IP ban user
       * Rescind IP ban user
     * Submissions
-      * Approve post
-      * Remove post
+      * Approve‡
+      * Remove‡
     * Comments
-      * Approve comment
-      * Remove comment
+      * Approve‡
+      * Remove‡
     * User Flair†
       * Add user flair†
       * Modify user flair†
@@ -135,7 +138,7 @@ _Work in progress... Reviewing Postmill object models as starting point_
       * Save
       * Edit
       * Delete
-  * Moderator
+  * Moderator (inherits user)
     * Bans
       * Ban user
       * Rescind user ban
@@ -147,17 +150,22 @@ _Work in progress... Reviewing Postmill object models as starting point_
       * View reported‡
       * View spam†
       * Submissions
-        * Approve submission‡
-        * Remove submission‡
+        * Approve‡
+        * Remove‡
       * Comments
-        * Approve comment‡
-        * Remove comment‡
+        * Approve‡
+        * Remove‡
   * User
     * Session
       * Log in
       * Log out
       * Change password
       * Recover password
+    * Profile
+      * Biography
+      * Overview permalinks
+      * Submission permalinks
+      * Comment permalinks
     * Message
     * Block
       * Block
