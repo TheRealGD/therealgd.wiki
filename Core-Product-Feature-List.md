@@ -7,11 +7,26 @@ _Work in progress... Reviewing Postmill object models as starting point_
 ----
 
   * Themes
+    * Create
+    * Save
+    * Edit
+    * Delete
   * Wiki
+    * Page
+      * Create
+      * Save
+      * Edit
+      * Delete
   * Forum
     * Title
+      * Edit
+      * Save
     * Description
+      * Edit
+      * Save
     * Sidebar
+      * Edit
+      * Save
     * Log
       * Entry
         * Ban
