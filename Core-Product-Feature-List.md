@@ -51,9 +51,8 @@ _Work in progress... Reviewing Postmill object models as starting point_
       * Admin Undistinguish†
       * Moderator Distinguish†
       * Moderator Undistinguish†
-
   * Comment
-    * Initiate
+    * Create
     * Save
     * Edit
     * Delete
@@ -75,21 +74,23 @@ _Work in progress... Reviewing Postmill object models as starting point_
       * Moderator Distinguish†
       * Moderator Undistinguish†
   * Message
-    * Initiate
+    * Create
     * Save
     * Reply
     * Report
   * Admin
-    * Ban user
-    * Rescind user ban
-    * IP ban user
-    * Rescind IP ban user
+    * Bans
+      * Ban user
+      * Rescind user ban
+      * IP ban user
+      * Rescind IP ban user
     * Approve comment
     * Remove comment
     * Approve post
     * Remove post    
     * Forum
       * Create
+      * Save
       * Modify
       * Delete
       * Moderators
@@ -97,12 +98,17 @@ _Work in progress... Reviewing Postmill object models as starting point_
         * Remove
     * Announcement
       * Create
+      * Save
       * Edit
       * Delete
   * Moderator
-    * Ban user
-    * Rescind user ban
-    * Queue^2
+    * Bans
+      * Ban user
+      * Rescind user ban
+    * Flagging (?)
+      * Flag user
+      * Unflag user
+    * Queue‡
       * View blacklisted†
       * View reported‡
       * View spam†
@@ -118,7 +124,6 @@ _Work in progress... Reviewing Postmill object models as starting point_
       * Log out
       * Change password
       * Recover password
-    * Flag
     * Message
     * Block
       * Block
