@@ -6,9 +6,6 @@ _Work in progress... Reviewing Postmill object models as starting point_
     * Title
     * Description
     * Sidebar
-    * Moderators
-      * Add
-      * Remove
     * Log
       * Entry
         * Ban
@@ -26,18 +23,21 @@ _Work in progress... Reviewing Postmill object models as starting point_
     * Initiate
     * Save
     * Edit
-    * Image (og:image)
-    * Add Flair
-    * Modify Flair
-    * Remove Flair
+    * Image (open graph image scrape)
+    * Flair†
+      * Add
+      * Edit
+      * Remove
     * Upvote
     * Downvote
     * Lock
     * Unlock
     * Sticky
     * Unsticky
-    * Distinguish
-    * Undistinguish
+    * Admin Distinguish†
+    * Admin Undistinguish†
+    * Moderator Distinguish†
+    * Moderator Undistinguish†
     * Delete
     * Reply
     * Report
@@ -52,10 +52,10 @@ _Work in progress... Reviewing Postmill object models as starting point_
     * Downvote
     * Sticky
     * Unsticky
-    * Admin Distinguish
-    * Admin Undistinguish
-    * Moderator Distinguish
-    * Moderator Undistinguish
+    * Admin Distinguish†
+    * Admin Undistinguish†
+    * Moderator Distinguish†
+    * Moderator Undistinguish†
     * Delete
     * Reply
     * Report
@@ -73,22 +73,31 @@ _Work in progress... Reviewing Postmill object models as starting point_
     * Approve comment
     * Remove comment
     * Approve post
-    * Remove post
-    * Add moderator
-    * Remove moderator
-    * Create forum
-    * Remove forum
+    * Remove post    
+    * Forum
+      * Create
+      * Modify
+      * Delete
+      * Moderators
+        * Add
+        * Remove
+    * Announcement
+      * Create
+      * Edit
+      * Delete
   * Moderator
     * Ban user
     * Rescind user ban
     * Queue^2
-      * View blacklisted^1
-      * View reported^2
-      * View spam^1
-    * Approve comment
-    * Remove comment
-    * Approve post
-    * Remove post
+      * View blacklisted†
+      * View reported‡
+      * View spam†
+      * Approve comment‡
+      * Remove comment‡
+      * Approve post‡
+      * Remove post‡
+    * Delete comment
+    * Delete post
   * User
     * Flag
     * Log in
@@ -106,5 +115,5 @@ _Work in progress... Reviewing Postmill object models as starting point_
       * View submission replies
       * View comment replies
 
-^1 - Not implemented
-^2 - In-process
+† - Not implemented
+‡ - In-process
