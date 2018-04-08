@@ -30,9 +30,10 @@ _Work in progress... Reviewing Postmill object models as starting point_
     * Log
       * Entry
         * Ban
-        * Comment Deletion
-        * Submission Deletion
-        * Submission Lock
+        * Comment deletion
+        * Submission deletion
+        * Submission lock
+        * Submission unlock
     * Subscription
       * Subscribe
       * Unsubscribe
@@ -62,10 +63,10 @@ _Work in progress... Reviewing Postmill object models as starting point_
       * Sticky
       * Unsticky
     * Distinguish†
-      * Admin Distinguish†
-      * Admin Undistinguish†
-      * Moderator Distinguish†
-      * Moderator Undistinguish†
+      * Admin distinguish†
+      * Admin undistinguish†
+      * Moderator distinguish†
+      * Moderator undistinguish†
   * Comment
     * Create
     * Save
@@ -73,10 +74,10 @@ _Work in progress... Reviewing Postmill object models as starting point_
     * Delete
     * Reply
     * Report
-    * Flair
-      * Add Flair†
-      * Modify Flair†
-      * Remove Flair†
+    * Flair†
+      * Add flair†
+      * Modify flair†
+      * Remove flair†
     * Voting
       * Upvote
       * Downvote
@@ -84,10 +85,10 @@ _Work in progress... Reviewing Postmill object models as starting point_
       * Sticky
       * Unsticky
     * Distinguish
-      * Admin Distinguish†
-      * Admin Undistinguish†
-      * Moderator Distinguish†
-      * Moderator Undistinguish†
+      * Admin distinguish†
+      * Admin undistinguish†
+      * Moderator distinguish†
+      * Moderator undistinguish†
   * Message
     * Create
     * Save
@@ -99,10 +100,16 @@ _Work in progress... Reviewing Postmill object models as starting point_
       * Rescind user ban
       * IP ban user
       * Rescind IP ban user
-    * Approve comment
-    * Remove comment
-    * Approve post
-    * Remove post    
+    * Submissions
+      * Approve post
+      * Remove post
+    * Comments
+      * Approve comment
+      * Remove comment
+    * User Flair†
+      * Add user flair†
+      * Modify user flair†
+      * Remove user flair†
     * Forum
       * Create
       * Save
@@ -127,12 +134,12 @@ _Work in progress... Reviewing Postmill object models as starting point_
       * View blacklisted†
       * View reported‡
       * View spam†
-      * Approve comment‡
-      * Remove comment‡
-      * Approve post‡
-      * Remove post‡
-    * Delete comment
-    * Delete post
+      * Submissions
+        * Approve submission‡
+        * Remove submission‡
+      * Comments
+        * Approve comment‡
+        * Remove comment‡
   * User
     * Session
       * Log in
