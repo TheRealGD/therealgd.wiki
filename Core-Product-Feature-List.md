@@ -33,8 +33,7 @@ _Work in progress... Reviewing Postmill object models as starting point_
       * Save
     * Log
       * Entry
-        * User ban
-        * Rescind user ban
+        * Ban
         * Comment deletion
         * Submission deletion
         * Submission lock
@@ -44,10 +43,7 @@ _Work in progress... Reviewing Postmill object models as starting point_
       * Unsubscribe
     * Submissions
     * Featured?
-    * Theme/stylesheet
-      * Default
-      * Available themes
-      * Create theme
+    * Theme
     * Bans
     * Wiki†
       * Page†
@@ -71,12 +67,12 @@ _Work in progress... Reviewing Postmill object models as starting point_
       * Edit†
       * Remove†
     * Voting
-      * Upvotea
+      * Upvote
       * Downvote
     * Lock
       * Lock
       * Unlock
-    * Sticky (implemented as forum mod post)
+    * Sticky
       * Sticky
       * Unsticky
     * Distinguish†
@@ -89,9 +85,14 @@ _Work in progress... Reviewing Postmill object models as starting point_
     * Save
     * Edit
     * Delete
+    * Delete with replies (?)
     * Reply
     * Report
     * Permalink
+    * Role
+      * Admin
+      * Moderator
+      * None
     * Flair†
       * Add flair†
       * Modify flair†
@@ -164,25 +165,6 @@ _Work in progress... Reviewing Postmill object models as starting point_
       * Log out
       * Change password
       * Recover password
-    * Settings
-      * Default front page
-        * Featured
-        * Subscribed
-        * All
-        * Moderated
-      * Link preferences
-        * Open in new tab
-        * Browse forward
-      * Fetch submission titles
-      * Preferred theme
-        * Default
-        * User selection
-      * Night mode
-        * Enabled
-        * Disabled
-      * Custom sytlesheets
-        * Enabled
-        * Disabled
     * Profile
       * Biography
       * Overview permalinks
@@ -192,7 +174,6 @@ _Work in progress... Reviewing Postmill object models as starting point_
     * Block
       * Block
       * Unblock
-    * Block list
     * Notifications
       * Show notifications
       * Clear notifications
