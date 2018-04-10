@@ -165,12 +165,25 @@ _Work in progress... Reviewing Postmill object models as starting point_
       * Log out
       * Change password
       * Recover password
+    * Settings
+      * Language?
+      * Front page
+      * Open links in new tab
+      * Auto-fetch submission titles
+      * Preferred theme
+      * Night mode
+      * Show custom stylesheets
     * Profile
       * Biography
-      * Overview permalinks
-      * Submission permalinks
-      * Comment permalinks
-    * Message
+        * Edit
+        * Save
+      * History overview
+      * Submission overview
+      * Comment overview
+    * Messages
+      * Overview
+      * View message chain
+      * Reply
     * Block
       * Block
       * Unblock
