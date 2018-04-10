@@ -33,7 +33,8 @@ _Work in progress... Reviewing Postmill object models as starting point_
       * Save
     * Log
       * Entry
-        * Ban
+        * User ban
+        * Rescind user ban
         * Comment deletion
         * Submission deletion
         * Submission lock
@@ -43,7 +44,10 @@ _Work in progress... Reviewing Postmill object models as starting point_
       * Unsubscribe
     * Submissions
     * Featured?
-    * Theme
+    * Theme/stylesheet
+      * Default
+      * Available themes
+      * Create theme
     * Bans
     * Wiki†
       * Page†
@@ -67,12 +71,12 @@ _Work in progress... Reviewing Postmill object models as starting point_
       * Edit†
       * Remove†
     * Voting
-      * Upvote
+      * Upvotea
       * Downvote
     * Lock
       * Lock
       * Unlock
-    * Sticky
+    * Sticky (implemented as forum mod post)
       * Sticky
       * Unsticky
     * Distinguish†
@@ -85,14 +89,9 @@ _Work in progress... Reviewing Postmill object models as starting point_
     * Save
     * Edit
     * Delete
-    * Delete with replies (?)
     * Reply
     * Report
     * Permalink
-    * Role
-      * Admin
-      * Moderator
-      * None
     * Flair†
       * Add flair†
       * Modify flair†
@@ -114,6 +113,10 @@ _Work in progress... Reviewing Postmill object models as starting point_
     * Reply
     * Report
   * Admin (inherits moderator/user)
+    * Global
+      * Administrators
+        * Add
+        * Remove
     * Bans
       * Ban user
       * Rescind user ban
@@ -166,27 +169,34 @@ _Work in progress... Reviewing Postmill object models as starting point_
       * Change password
       * Recover password
     * Settings
-      * Language?
-      * Front page
-      * Open links in new tab
-      * Auto-fetch submission titles
+      * Default front page
+        * Featured
+        * Subscribed
+        * All
+        * Moderated
+      * Link preferences
+        * Open in new tab
+        * Browse forward
+      * Fetch submission titles
       * Preferred theme
+        * Default
+        * User selection
       * Night mode
-      * Show custom stylesheets
+        * Enabled
+        * Disabled
+      * Custom sytlesheets
+        * Enabled
+        * Disabled
     * Profile
       * Biography
-        * Edit
-        * Save
-      * History overview
-      * Submission overview
-      * Comment overview
-    * Messages
-      * Overview
-      * View message chain
-      * Reply
+      * Overview permalinks
+      * Submission permalinks
+      * Comment permalinks
+    * Message
     * Block
       * Block
       * Unblock
+    * Block list
     * Notifications
       * Show notifications
       * Clear notifications
