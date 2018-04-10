@@ -198,9 +198,6 @@ _Work in progress... Reviewing Postmill object models as starting point_
       * Overview
       * View message chain
       * Reply
-      * Overview permalinks
-      * Submission permalinks
-      * Comment permalinks
     * Message
     * Block
       * Block
