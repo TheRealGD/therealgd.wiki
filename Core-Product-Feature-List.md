@@ -189,6 +189,15 @@ _Work in progress... Reviewing Postmill object models as starting point_
         * Disabled
     * Profile
       * Biography
+        * Edit
+        * Save
+      * History overview
+      * Submission overview
+      * Comment overview
+    * Messages
+      * Overview
+      * View message chain
+      * Reply
       * Overview permalinks
       * Submission permalinks
       * Comment permalinks
